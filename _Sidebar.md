@@ -1,1 +1,3 @@
-1. Test
+1. Home
+2. Story
+3. Theme
