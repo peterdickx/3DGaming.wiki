@@ -3,7 +3,7 @@
 3. [Theme](Theme)
 4. [Story Progression](StoryProgression)
 5. [Gameplay](Gameplay)
-   5.1. [Goals](Goals)
+   1. [Goals](Goals)
 2. [User Skills](UserSkills)
 ## [Game mechanics](Gamemechanics)
 ## [Items & power-ups](Items&power-ups)
