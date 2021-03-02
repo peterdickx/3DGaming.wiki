@@ -1,1 +1,1 @@
-Welcome to the 3DGaming wiki!
+Short summary of the contents of the GDD
