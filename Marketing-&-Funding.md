@@ -10,3 +10,7 @@ Is there any Government funding we can apply to?
 Create a press kit and send to gaming news websites.
 Start a YouTube Channel and post development diary videos.
 Etc.…
+
+* Demographics
+* Platforms & Monetization
+* Localization
