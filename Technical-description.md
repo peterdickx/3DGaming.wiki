@@ -14,6 +14,5 @@ Could add Mac and/or console support (through e-stores) in a future.
 
 Consider the following engines: Marmalade, Unity 3D, Unreal Engine 4.
 
-For project management use JIRA. Use Perforce for storing code and assets.
+For project management use Trello. Use Github (LFS) for storing code and assets.
 
-TBD properly in Technical Design Document.
