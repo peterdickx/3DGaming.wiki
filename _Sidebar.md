@@ -1,7 +1,7 @@
 1. [Home](Home)
 2. [Story](Story)
 3. [Theme](Theme)
-4. [StoryProgression](Story Progression)
+4. [Story Progression](StoryProgression)
 5. [Gameplay](Gameplay)
 5.1 [Goals](Goals)
 5.2 [User Skills](User Skills)
